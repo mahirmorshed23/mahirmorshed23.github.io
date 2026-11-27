@@ -6,7 +6,7 @@ window.PORTFOLIO_CONFIG = {
   headline: "Developer. Problem solver. Perpetual builder.",
   intro: "I turn ideas into things people can use. From the first line of code to the final interaction, I build for the web with curiosity and care.",
 
-  portrait: "assets/profile.png",
+  portrait: "assets/profile.jpg",
   portraitLight: "assets/profile-light.jpg", // Used in Light Mode (replace with your second image path)
 
   email: "mahirmorshed005@gmail.com",
